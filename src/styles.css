@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Performance optimizations */
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Enable GPU acceleration for animations */
+body {
+  transform: translateZ(0);
+  will-change: auto;
+}
+
+/* Optimize heavy animated elements */
+.will-animate {
+  will-change: transform, opacity;
+  transform: translate3d(0, 0, 0);
+}
